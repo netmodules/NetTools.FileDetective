@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.11.12306.390 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetTools.FileDetective", "NetTools.FileDetective\NetTools.FileDetective.csproj", "{AB397FE3-9B3A-48D3-B54E-53B51DE4857A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetTools.FileDetective.TestProject", "NetTools.FileDetective.TestProject\NetTools.FileDetective.TestProject.csproj", "{2948EE39-0F29-4E76-94DD-18EC6E225419}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB397FE3-9B3A-48D3-B54E-53B51DE4857A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB397FE3-9B3A-48D3-B54E-53B51DE4857A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB397FE3-9B3A-48D3-B54E-53B51DE4857A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB397FE3-9B3A-48D3-B54E-53B51DE4857A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2948EE39-0F29-4E76-94DD-18EC6E225419}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2948EE39-0F29-4E76-94DD-18EC6E225419}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2948EE39-0F29-4E76-94DD-18EC6E225419}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2948EE39-0F29-4E76-94DD-18EC6E225419}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2F749EAA-E10D-45E3-A927-073E6DE4F4A2}
+	EndGlobalSection
+EndGlobal

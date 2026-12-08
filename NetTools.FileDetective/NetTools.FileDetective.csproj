@@ -10,8 +10,7 @@
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
     <PackageId>NetTools.FileDetective</PackageId>
     <Title>NetTools.FileDetective</Title>
-    <Version>1.0.0</Version>
-    <Authors>John Earnshaw</Authors>
+    <Authors>John Earnshaw, NetModules Ltd</Authors>
     <Copyright>John Earnshaw</Copyright>
     <Company>NetModules Ltd</Company>
     <PackageIcon>icon.png</PackageIcon>
@@ -23,6 +22,7 @@
     <RepositoryUrl>https://github.com/netmodules/NetTools.FileDetective.git</RepositoryUrl>
     <PackageTags>file-detection;file-type;file-signature;file-fingerprint;magic-numbers;mime-type;mimetypes;content-type;file-hashing;sha256;md5;text-encoding;utf-8;bom;byte-order-mark;forensics;upload-validation;security;binary-analysis;netstandard;nettools;netmodules</PackageTags>
     <Description>A forensic file inspection library for .NET Standard 2.1. Identify true file types by binary and text magic-number signatures (headers, trailers, offsets, wildcards, and custom rules), resolve IANA MIME types bidirectionally, generate and verify cryptographic hashes (MD5, SHA-1, SHA-256, SHA-384, SHA-512) with constant-time comparison, detect Byte Order Marks (BOMs) and character encodings, and recognize structured text formats (JSON, JSON Lines, XML, CSV). Ideal for file upload validation, security scanning, firmware verification, and data pipelines.</Description>
+    <Version>1.0.1</Version>
   </PropertyGroup>
 
   <ItemGroup>
@@ -30,8 +30,10 @@
   </ItemGroup>
 
   <ItemGroup>
+    <None Include="..\docs\DOCUMENTATION.md" />
     <None Include="..\README.md" Pack="true" PackagePath="\" />
     <None Include="..\assets\icon.png" Pack="true" PackagePath="\" />
+    <None Include="..\assets\banner.png" />
   </ItemGroup>
 
 </Project>

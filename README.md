@@ -1,26 +1,15 @@
-<p align="center">
-  <img src="assets/banner.png" alt="NetTools.FileDetective - Forensic File Inspector for .NET" width="100%" />
-</p>
+![NetTools.FileDetective](https://raw.githubusercontent.com/netmodules/NetTools.FileDetective/main/assets/banner.png)
 
-<p align="center">
-  <a href="https://www.nuget.org/packages/NetTools.FileDetective">
-    <img src="https://img.shields.io/nuget/v/NetTools.FileDetective.svg?style=flat-square&logo=nuget&color=004880" alt="NuGet Version" />
-  </a>
-  <a href="https://www.nuget.org/packages/NetTools.FileDetective">
-    <img src="https://img.shields.io/nuget/dt/NetTools.FileDetective.svg?style=flat-square&logo=nuget&color=0078D7" alt="NuGet Downloads" />
-  </a>
-  <img src="https://img.shields.io/badge/.NET%20Standard-2.1-512BD4?style=flat-square&logo=dotnet" alt=".NET Standard 2.1" />
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License" />
-  </a>
-  <a href="https://github.com/netmodules/NetTools.FileDetective">
-    <img src="https://img.shields.io/github/stars/netmodules/NetTools.FileDetective?style=flat-square&logo=github" alt="GitHub Stars" />
-  </a>
-</p>
+# NetTools.FileDetective
 
-<p align="center">
-  <strong>Forensic file inspection for .NET Standard 2.1</strong> - <em>Never trust a file extension. Examine the bytes.</em>
-</p>
+[![NuGet](https://img.shields.io/nuget/v/NetTools.FileDetective.svg?style=flat-square&logo=nuget&color=004880)](https://www.nuget.org/packages/NetTools.FileDetective/)
+[![Downloads](https://img.shields.io/nuget/dt/NetTools.FileDetective.svg?style=flat-square&logo=nuget&color=0078D7)](https://www.nuget.org/packages/NetTools.FileDetective/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](https://tldrlegal.com/license/mit-license)
+[![.NET Standard 2.1](https://img.shields.io/badge/.NET%20Standard-2.1-512BD4.svg?style=flat-square&logo=dotnet)](https://dotnet.microsoft.com/)
+[![NetModules Ltd](https://img.shields.io/badge/Organization-NetModules%20Ltd-0EA5E9.svg)](https://github.com/netmodules)
+[![Stars](https://img.shields.io/github/stars/netmodules/NetTools.FileDetective?style=flat-square&logo=github)](https://github.com/netmodules/NetTools.FileDetective)
+
+**Forensic file inspection for .NET Standard 2.1** - Never trust a file extension. Examine the bytes.
 
 ---
 
